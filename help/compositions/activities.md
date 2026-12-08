@@ -428,7 +428,7 @@ Depois de adicionar os mapeamentos, é possível selecionar a identidade e o nam
 
 Além disso, você pode definir a expiração dos dados para o público-alvo. A expiração dos dados determina o número de dias após o qual a associação de público-alvo expirará. A expiração dos dados pode variar de 1 a 3.650 dias (10 anos). Por padrão, esse valor é definido como 30.
 
-Depois de salvar um público-alvo, você pode usar a API de públicos-alvo externos para atualizar as propriedades do público-alvo externo, incluindo a extensão da data de expiração dos dados. Estenda a data de expiração para reter os dados do público-alvo além da data de expiração atual. Para obter mais informações, consulte [atualizar um público-alvo externo](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/api/external-audiences#update-audience) e [estender a expiração dos dados para um público-alvo externo](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/api/external-audiences#extend-data-expiration).
+Depois de salvar um público-alvo, você pode usar a API de públicos-alvo externos para atualizar as propriedades do público-alvo externo, incluindo a extensão da data de expiração dos dados. Estenda a data de expiração para reter os dados do público-alvo além da data de expiração atual. Para obter mais informações, consulte [atualizar um público-alvo externo](https://experienceleague.adobe.com/pt-br/docs/experience-platform/segmentation/api/external-audiences#update-audience) e [estender a expiração dos dados para um público-alvo externo](https://experienceleague.adobe.com/pt-br/docs/experience-platform/segmentation/api/external-audiences#extend-data-expiration).
 
 +++
 
@@ -517,7 +517,7 @@ Essa atividade é usada para enriquecer esquemas trazendo atributos e insights a
 
 >[!IMPORTANT]
 >
->Se o conjunto de dados selecionado **não** tiver a substituição habilitada, os dados serão **substituídos**. Para saber como habilitar a substituição para seus conjuntos de dados, leia o [guia de habilitação de substituição](https://experienceleague.adobe.com/en/docs/experience-platform/catalog/datasets/enable-upsert).
+>Se o conjunto de dados selecionado **não** tiver a substituição habilitada, os dados serão **substituídos**. Para saber como habilitar a substituição para seus conjuntos de dados, leia o [guia de habilitação de substituição](https://experienceleague.adobe.com/pt-br/docs/experience-platform/catalog/datasets/enable-upsert).
 
 Depois de adicionar a atividade **[!UICONTROL Salvar Campos]** à sua composição, você pode dar um rótulo para a atividade e selecionar o esquema do Adobe Experience Platform que deseja usar. O esquema pode ser um esquema padrão ou relacional.
 
