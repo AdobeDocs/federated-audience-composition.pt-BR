@@ -7,10 +7,10 @@ TQID: https://experienceleague.adobe.com/SWOFxsQrWwsWdyiaxZP2H3XuX-E0PfRu2C5zZtX
 product_v2:
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
-source-git-commit: d0741e5bb922248bab2ef137570b34c1a2d8b16d
+source-git-commit: 5e66aa3192f15062517a2398f87212c7e7c94622
 workflow-type: tm+mt
-source-wordcount: '326'
-ht-degree: 100%
+source-wordcount: '388'
+ht-degree: 84%
 ---
 # Trabalhar com públicos-alvo {#gs-audiences}
 
@@ -27,6 +27,16 @@ O público-alvo criado usando a Composição de dados federados da Adobe inclui 
 Depois de executar a composição, o público-alvo resultante é salvo na Adobe Experience Platform como um público-alvo externo e disponibilizado na Adobe Real-time Customer Data Platform e/ou no Adobe Journey Optimizer.
 
 Você pode ativar esses públicos-alvo para qualquer destino compatível com a Adobe Experience Platform. Saiba como trabalhar com destinos na [Adobe Experience Platform](https://experienceleague.adobe.com/pt-br/docs/experience-platform/destinations/home){target="_blank"}
+
+>[!IMPORTANT]
+>
+>Antes de criar um público-alvo com a Composição de público-alvo federado, verifique se os dados de origem no data warehouse atendem aos requisitos de higiene de dados. Caracteres não aceitos nos dados de origem podem causar falha na criação de públicos-alvo no Portal de público-alvo.
+>
+>Alguns exemplos de caracteres incompatíveis incluem:
+>* Barra invertida (`\`)
+>* Aspas duplas (`"`) dentro de um valor
+>* Aspas duplas seguidas por vírgula (`"",`), por exemplo: `""Nation Wide Financial"", Investment`
+>* Caracteres de controle como `\u0000` e `\u0002`
 
 >[!NOTE]
 >
