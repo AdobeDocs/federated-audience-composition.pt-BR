@@ -1,13 +1,11 @@
 ---
 title: Conectar-se à Composição de Público Federado usando uma conexão privada
 description: Saiba como configurar e se conectar à Federated Audience Composition usando uma conexão privada. Isso inclui PrivateLink ou VPN site a site.
-source-git-commit: c4096e842caf383dee2e43bc80e18e1ac2036faf
+source-git-commit: 859e692aa812cd1784b0aeeeb1002b6ec7beada0
 workflow-type: tm+mt
-source-wordcount: '1634'
-ht-degree: 0%
-
+source-wordcount: '1600'
+ht-degree: 1%
 ---
-
 
 # Conectividade privada com a Federated Audience Composition
 
@@ -146,8 +144,10 @@ Agora você pode configurar seus túneis VPN no Azure VPN Gateway. Para obter ma
 
 Para se conectar com o Google Big Query, primeiro será necessário criar um gateway de VPN de alta disponibilidade da Google Cloud Platform e um roteador de nuvem.
 
-Depois de configurar o gateway HA VPN GCP e o roteador de nuvem, compartilhe os seguintes detalhes com o representante do Atendimento ao cliente da Adobe: **Gateway HA VPN GCP**, **IP de PSC (Conexão de Serviço Privado)** e o **ASN (Número de Sistema Autônomo)**.
+Depois de configurar seu gateway GCP HA VPN e o roteador de nuvem, compartilhe os seguintes detalhes com o representante do Atendimento ao cliente da Adobe:
 
-Com esses detalhes, o Adobe pode estabelecer os túneis VPN necessários para sua conexão. Depois de estabelecer os túneis VPN, a Adobe fornece os **endereços IP público e privado de Túnel VPN**, as **chaves pré-compartilhadas** e o **número de sistema autônomo**.
+* Detalhes do gateway VPN HA GCP
+* Endereço IP da Conexão de Serviço Privado (PSC)
+* ASN (Autonomous System Number, número de sistema autônomo)
 
-Agora você pode configurar os túneis VPN na sua conta da Google Cloud Platform. Para obter mais informações, leia o [guia Criar conexões VPN HA](https://docs.cloud.google.com/network-connectivity/docs/vpn/tutorials/create-ha-vpn-connections-google-cloud-aws).
+Agora você pode configurar os túneis VPN na sua conta da Google Cloud Platform. Para obter mais informações, consulte a documentação da Google Cloud em [criando o guia de conexões VPN HA](https://docs.cloud.google.com/network-connectivity/docs/vpn/tutorials/create-ha-vpn-connections-google-cloud-aws).
