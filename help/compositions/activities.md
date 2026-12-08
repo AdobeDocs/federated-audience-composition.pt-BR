@@ -7,9 +7,9 @@ TQID: https://experienceleague.adobe.com/hyCx0law7owYRhatvfX4o9OJQkd0pYEaj47iLi5
 product_v2:
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
-source-git-commit: 062f7f55aafbbe5999c1a0d31ddea542f9b4b75d
+source-git-commit: 77c68f4582cea830886d74a9834a73690a7f377e
 workflow-type: tm+mt
-source-wordcount: '5480'
+source-wordcount: '5559'
 ht-degree: 37%
 ---
 # Visão geral das atividades
@@ -241,7 +241,7 @@ A atividade **Deduplication** remove todos os resultados duplicados no público.
 >
 >Se você tiver várias transições de entrada, primeiro precisará selecionar o **Conjunto principal** na lista suspensa.
 
-Depois de adicionar uma atividade **Desduplicação**, você pode escolher os campos para identificar duplicatas. Selecione **Adicionar atributo** para identificar os campos em que podem ocorrer duplicatas.
+Depois de adicionar uma atividade **Desduplicação**, você pode escolher os campos para identificar duplicatas. Select **Adicionar atributo** para identificar os campos em que podem ocorrer duplicatas.
 
 ![](./assets/activities/deduplication.png)
 
@@ -376,7 +376,7 @@ Depois de escolher **Condições de reconciliação avançadas**, selecione **Cr
 
 >[!ENDTABS]
 
-Também é possível filtrar os dados reconciliados. Selecione **Criar filtro** para criar uma condição personalizada usando o Query Modeler. Para obter mais informações sobre como usar a Modeler de consulta, leia a [Visão geral da Modeler de consulta](../query/home.md)
+Também é possível filtrar os dados reconciliados. Select **Crie um filtro** para criar uma condição personalizada usando o Query Modeler. Para obter mais informações sobre como usar a Modeler de consulta, leia a [Visão geral da Modeler de consulta](../query/home.md)
 
 +++
 
@@ -422,11 +422,13 @@ Depois de adicionar a atividade **Salvar público-alvo** à sua composição, vo
 
 ![](./assets/activities/save-audience.png){zoomable="yes" width="30%"}
 
-Agora você pode especificar os mapeamentos para selecionar quais campos deseja transferir para o público-alvo recém-criado. Selecione **Adicionar mapeamento de público-alvo** e escolha os campos de público-alvo de origem e de destino, repetindo quantas vezes forem necessárias.
+Agora você pode especificar os mapeamentos para selecionar quais campos deseja transferir para o público-alvo recém-criado. Select **Adicionar mapeamento de público-alvo** e escolha os campos de público-alvo de origem e destino, repetindo quantas vezes forem necessárias.
 
 Depois de adicionar os mapeamentos, é possível selecionar a identidade e o namespace principais para identificar os perfis direcionados no banco de dados. O campo de identidade principal é usado para identificar os perfis, enquanto o namespace de identidade atua como uma chave para identificar a identidade.
 
 Além disso, você pode definir a expiração dos dados para o público-alvo. A expiração dos dados determina o número de dias após o qual a associação de público-alvo expirará. A expiração dos dados pode variar de 1 a 3.650 dias (10 anos). Por padrão, esse valor é definido como 30.
+
+Depois de salvar um público-alvo, você pode usar a API de públicos-alvo externos para atualizar as propriedades do público-alvo externo, incluindo a extensão da data de expiração dos dados. Estenda a data de expiração para reter os dados do público-alvo além da data de expiração atual. Para obter mais informações, consulte [atualizar um público-alvo externo](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/api/external-audiences#update-audience) e [estender a expiração dos dados para um público-alvo externo](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/api/external-audiences#extend-data-expiration).
 
 +++
 
@@ -515,7 +517,7 @@ Essa atividade é usada para enriquecer esquemas trazendo atributos e insights a
 
 >[!IMPORTANT]
 >
->Se o conjunto de dados selecionado **não** tiver a substituição habilitada, os dados serão **substituídos**. Para saber como habilitar a substituição para seus conjuntos de dados, leia o [guia de habilitação de substituição](https://experienceleague.adobe.com/pt-br/docs/experience-platform/catalog/datasets/enable-upsert).
+>Se o conjunto de dados selecionado **não** tiver a substituição habilitada, os dados serão **substituídos**. Para saber como habilitar a substituição para seus conjuntos de dados, leia o [guia de habilitação de substituição](https://experienceleague.adobe.com/en/docs/experience-platform/catalog/datasets/enable-upsert).
 
 Depois de adicionar a atividade **[!UICONTROL Salvar Campos]** à sua composição, você pode dar um rótulo para a atividade e selecionar o esquema do Adobe Experience Platform que deseja usar. O esquema pode ser um esquema padrão ou relacional.
 
@@ -529,7 +531,7 @@ Se você selecionar um esquema padrão, precisará escolher o conjunto de dados 
 
 ![A seção selecionar conjunto de dados está realçada.](/help/compositions/assets/activities/enrich-fields/select-dataset-standard.png){width="300" zoomable="yes"}
 
-Após selecionar o conjunto de dados, você pode ver o campo de identidade principal que será usado para identificar perfis no banco de dados. No entanto, será necessário mapear os campos primário e obrigatório. Selecione **[!UICONTROL Adicionar campos]** e especifique o campo **[!UICONTROL Source]** (dados externos) e o campo **[!UICONTROL Destino]** (campo de esquema) para cada atributo que você deseja mapear.
+Após selecionar o conjunto de dados, você pode ver o campo de identidade principal que será usado para identificar perfis no banco de dados. No entanto, será necessário mapear os campos primário e obrigatório. Select **[!UICONTROL Adicione campos]** e especifique o campo **[!UICONTROL Source]** (dados externos) e o campo **[!UICONTROL Destino]** (campo de esquema) para cada atributo que você deseja mapear.
 
 ![O botão adicionar campos e a seção de mapeamento de campos estão realçados.](/help/compositions/assets/activities/enrich-fields/specify-mapping-standard.png){width="300" zoomable="yes"}
 
@@ -550,7 +552,7 @@ Se você selecionar um esquema relacional, precisará escolher o conjunto de dad
 
 ![A seção selecionar conjunto de dados está realçada.](/help/compositions/assets/activities/enrich-fields/select-dataset-relational.png){width="300" zoomable="yes"}
 
-Após selecionar o conjunto de dados, você pode ver a chave primária e o descritor de versão do banco de dados.  No entanto, será necessário mapear a chave primária e os campos obrigatórios. Selecione **[!UICONTROL Adicionar campo]s** e especifique o campo **[!UICONTROL Source]** (dados externos) e o campo **[!UICONTROL Destino]** (campo de esquema) para cada atributo que você deseja mapear.
+Após selecionar o conjunto de dados, você pode ver a chave primária e o descritor de versão do banco de dados.  No entanto, será necessário mapear a chave primária e os campos obrigatórios. Select **[!UICONTROL Adicione o campo]s** e especifique o campo **[!UICONTROL Source]** (dados externos) e o campo **[!UICONTROL Destino]** (campo de esquema) para cada atributo que você deseja mapear.
 
 ![O botão adicionar campos e a seção de mapeamento de campos estão realçados.](/help/compositions/assets/activities/enrich-fields/specify-mapping-relational.png){width="300" zoomable="yes"}
 
@@ -619,7 +621,7 @@ A atividade **Split** separa a população de entrada em várias partes, depende
 >
 >Antes de executar a composição, certifique-se de ter ordenado os subconjuntos na ordem em que deseja que as divisões sejam executadas.
 
-Depois de adicionar a atividade **Split** à sua composição, você pode determinar como subdefinir seu público. Selecione **Adicionar segmento** para criar seus diferentes caminhos de ramificação.
+Depois de adicionar a atividade **Split** à sua composição, você pode determinar como subdefinir seu público. Select **Adicione um segmento** para criar seus diferentes caminhos de ramificação.
 
 Agora você pode fornecer detalhes para cada um desses subcaminhos. Você pode dar um nome ao subcaminho, bem como às condições de filtro. Para criar uma condição de filtragem, selecione **Criar filtro** e configure a regra de filtragem usando o Query Modeler. Para obter mais informações sobre como usar a Modeler de consulta, leia a [Visão geral da Modeler de consulta](../query/home.md).
 
