@@ -16,9 +16,9 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: d0741e5bb922248bab2ef137570b34c1a2d8b16d
+source-git-commit: 10dcdd07bea2a69db4f2413faa7979d3c58de318
 workflow-type: tm+mt
-source-wordcount: '4385'
+source-wordcount: '4460'
 ht-degree: 7%
 ---
 # Criar conexões na interface do Experience Platform
@@ -71,7 +71,7 @@ Para trabalhar com o banco de dados federado e o Adobe Experience Platform, prim
 
 Para criar uma conexão, selecione **[!UICONTROL Fontes]** na seção **[!UICONTROL Conexões]**.
 
-O catálogo Origens é exibido. Selecione **[!UICONTROL Dados federados]** para exibir a lista de bancos de dados federados disponíveis para sua organização.
+O catálogo Origens é exibido. **[!UICONTROL Dados federados]** do Select para exibir a lista de bancos de dados federados disponíveis para sua organização.
 
 ![A seção Dados Federados do Catálogo de Fontes está realçada.](/help/connections/assets/integrated/federated-data-sources.png)
 
@@ -143,7 +143,7 @@ Antes de configurar a autenticação da Entidade de Serviço, observe os seguint
 
 +++
 
-No Portal do Azure, primeiro será necessário criar um novo registro de aplicativo. Selecione **Registrar** depois de dar um nome exclusivo ao aplicativo. A página **Visão geral** é exibida. Anote os valores de **ID do Aplicativo (Cliente)** e **ID do Diretório (Locatário)**.
+No Portal do Azure, primeiro será necessário criar um novo registro de aplicativo. Select **Registrar** depois de dar um nome exclusivo ao aplicativo. A página **Visão geral** é exibida. Anote os valores de **ID do Aplicativo (Cliente)** e **ID do Diretório (Locatário)**.
 
 ![A ID do Aplicativo (Cliente) na página de visão geral está realçada.](/help/connections/assets/home/azure-client-id.png)
 
@@ -229,6 +229,7 @@ Se você selecionar **[!UICONTROL Autenticação básica]**, poderá adicionar a
 | Campo | Descrição |
 | ----- | ----------- |
 | Conta de serviço | O endereço de email da sua conta de serviço. Para obter mais informações, leia a [documentação da conta do Google Cloud Service](https://cloud.google.com/iam/docs/service-accounts-create){target="_blank"}. |
+| Caminho do arquivo de chave | Cole o conteúdo JSON completo do arquivo de chave da conta do serviço da Google Cloud exatamente como baixado da Google Cloud. Inclua todo o objeto JSON, desde a chave de abertura (`{`) até a chave de fechamento (`}`).<br><br>**Importante:** O campo **Caminho do arquivo de chaves** espera o conteúdo JSON completo do arquivo de chave de conta de serviço, não um caminho de arquivo. Não insira um caminho de arquivo, conteúdo JSON parcial ou uma versão modificada do arquivo de chave. |
 
 Se você selecionar **[!UICONTROL Código de autorização OAuth2]**, poderá adicionar as seguintes informações de logon:
 
@@ -242,7 +243,7 @@ Se você selecionar **[!UICONTROL Código de autorização OAuth2]**, poderá ad
 | Segredo do cliente | O segredo do cliente do seu projeto do Google BigQuery. Este campo atua como uma senha para o seu projeto. |
 | Escopo de acesso | Informações pré-preenchidas que listam os escopos para os quais o token OAuth está autorizado nos recursos da Google Cloud. |
 
-Selecione **[!UICONTROL Entrar]** para concluir sua autenticação.
+Select **[!UICONTROL Entre]** para concluir sua autenticação.
 
 Se você selecionar **[!UICONTROL WIF]**, **não** precisará fornecer informações de logon. No entanto, você **deve** adicionar a configuração da biblioteca do cliente como o **[!UICONTROL Caminho do arquivo de configuração]**. Para obter mais informações sobre a configuração da biblioteca do cliente, leia a [seção de configuração do Google BigQuery (Workload Identity Federation)](#wif-configuration).
 
@@ -339,7 +340,7 @@ Se você selecionar **[!UICONTROL Código de autorização OAuth2]**, poderá ad
 | ID de cliente | A ID do cliente do seu projeto do Snowflake. Este campo atua como um nome de usuário para o seu projeto. |
 | Segredo do cliente | O segredo do cliente do seu projeto do Snowflake. Este campo atua como uma senha para o seu projeto. |
 
-Selecione **[!UICONTROL Entrar]** para concluir sua autenticação.
+Select **[!UICONTROL Entre]** para concluir sua autenticação.
 
 Depois de inserir os detalhes de logon, é possível adicionar os seguintes detalhes:
 
@@ -468,7 +469,7 @@ Antes de definir a configuração da Google Cloud Platform, são necessários os
 
 No Google Cloud Console, crie um **Pool de Identidade da Carga de Trabalho** na **seção IAM e Administrador**. Isso permite organizar e gerenciar identidades externas.
 
-Selecione **Adicionar provedor** para criar um provedor de identidade. Isso configura uma confiança unidirecional entre o provedor de identidade na Google Cloud e o Pool de identidade do trabalhador, fornecendo os metadados relevantes sobre o provedor.
+Select **Adicionar provedor** para criar um provedor de identidade. Isso configura uma confiança unidirecional entre o provedor de identidade na Google Cloud e o Pool de identidade do trabalhador, fornecendo os metadados relevantes sobre o provedor.
 
 ![O botão Adicionar provedor está realçado na Google Cloud.](/help/connections/assets/home/select-add-provider.png)
 
@@ -482,11 +483,11 @@ Ao criar um provedor, será necessário fornecer as seguintes informações:
 | Provedor habilitado | Um booleano que determina se o provedor está ativado ou desativado. |
 | Mapeamento de atributos | Os mapeamentos para corresponder às funções. Essas informações já estão presentes. |
 
-Depois de criar o provedor, é necessário criar uma política IAM para permitir que as identidades do Pool de Identidades da Carga de Trabalho representem a Conta de Serviço. Selecione **Conceder acesso** para abrir a caixa de diálogo Conceder acesso à conta de serviço.
+Depois de criar o provedor, é necessário criar uma política IAM para permitir que as identidades do Pool de Identidades da Carga de Trabalho representem a Conta de Serviço. Select **Conceder acesso** para abrir a caixa de diálogo Conceder acesso à conta de serviço.
 
-Na caixa de diálogo, selecione **Conceder acesso usando representação de conta de serviço**. Na seção **Selecionar principais**, será necessário criar mapeamentos de atributos.
+Na caixa de diálogo, selecione **Conceder acesso usando representação de conta de serviço**. Na seção **Principais do Select**, será necessário criar mapeamentos de atributos.
 
-Selecione **aws_role** e adicione `arn:aws:sts::AWSAccountID:assumed-role/AWSRoleName` como valor, substituindo `AWSAccountID` e `AWSRoleName` pelos valores fornecidos anteriormente.
+Select **aws_role** e adicione `arn:aws:sts::AWSAccountID:assumed-role/AWSRoleName` como valor, substituindo `AWSAccountID` e `AWSRoleName` pelos valores fornecidos anteriormente.
 
 ![A caixa de diálogo Conceder acesso é exibida.](/help/connections/assets/home/aws-role.png)
 
